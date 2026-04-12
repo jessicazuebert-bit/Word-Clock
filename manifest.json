@@ -1,13 +1,11 @@
 {
-    "name": "word_clock_app",
-    "short_name": "word_clock_app",
-    "start_url": ".",
+    "name": "Word Clock",
+    "short_name": "Word Clock",
+    "start_url": "/",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
-    "prefer_related_applications": false,
+    "background_color": "#0A0A0F",
+    "theme_color": "#00D4FF",
+    "description": "Control your Word Clock",
     "icons": [
         {
             "src": "icons/Icon-192.png",
@@ -18,18 +16,6 @@
             "src": "icons/Icon-512.png",
             "sizes": "512x512",
             "type": "image/png"
-        },
-        {
-            "src": "icons/Icon-maskable-192.png",
-            "sizes": "192x192",
-            "type": "image/png",
-            "purpose": "maskable"
-        },
-        {
-            "src": "icons/Icon-maskable-512.png",
-            "sizes": "512x512",
-            "type": "image/png",
-            "purpose": "maskable"
         }
     ]
 }
